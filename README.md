@@ -53,7 +53,7 @@ Kociemba two-phase search, implemented from first principles:
 | i010 | 20 | 20 |
 
 Practice score **670,078** vs v1's 662,198 and the house baseline's 564,967.
-Total wall time ~56 s for all ten cubes on one CPU (limit 60 s).
+Total wall time ~46 s for all ten cubes on one CPU (limit 60 s).
 
 ## Usage
 

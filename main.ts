@@ -719,11 +719,14 @@ export const DEFAULT_OPTS: SearchOpts = {
 };
 
 // Pass 2 (retry) config: deeper phase-1 for the hardest cubes.
+// 70M nodes is enough for the d1=13 wins we measured (i003 needs 60M,
+// i004 reaches 20 at 70M) and keeps the whole run comfortably under
+// the 60s wall; 80M bought nothing extra.
 const RETRY_OPTS: SearchOpts = {
   attempts: 3,
   d1max: 13,
   g1PerAttempt: 10000,
-  nodeBudget: 80_000_000,
+  nodeBudget: 70_000_000,
   p2NodeCap: 400_000,
   target: 17, // overridden per cube to (pass1 moves - 1)
 };
